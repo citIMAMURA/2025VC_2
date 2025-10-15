@@ -1,0 +1,20 @@
+@charset "utf-8";
+body h1 {
+    font-weight: 800;
+    font-family: Osaka-mono, "MS Gothic", monospace;
+    color: #F200FF;
+    text-align: center;
+}
+ul li a {
+	line-height: 50px;
+}
+.teacher {
+    text-align: center;
+    font-size: large;
+    font-weight: 400;
+    font-family: "HGS創英角ﾎﾟｯﾌﾟ体";
+
+}
+body {
+    background-image: url(../../../../Users/81802/Downloads/24.jpg);
+}

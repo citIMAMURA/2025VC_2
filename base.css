@@ -1,0 +1,14 @@
+@charset "utf-8";
+body h1 {
+	color: #FF6B00;
+	font-family: "HGS創英角ﾎﾟｯﾌﾟ体";
+	text-align: center;
+}
+.key {
+    color: #FFFFFF;
+    background-color: #FF0000;
+    font-weight: 500;
+}
+body p img {
+    border: 10px double #978000;
+}
